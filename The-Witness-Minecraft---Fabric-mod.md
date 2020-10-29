@@ -39,3 +39,6 @@ Also can be crafted using the stone cutter
 
 <img width="400" alt="Screen Shot 2020-06-26 at 9 33 00 pm" src="https://user-images.githubusercontent.com/13775137/85852807-af597480-b7f4-11ea-99c2-9a64368bb3b0.png">
 
+
+## Puzzle Panels
+
