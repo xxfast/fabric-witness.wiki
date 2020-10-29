@@ -42,3 +42,22 @@ Also can be crafted using the stone cutter
 
 ## Puzzle Panels
 
+The core ingredient for all the puzzle panels are called **Ancient Puzzle Tablets** and crafted likewise
+
+<img width="241" alt="Screen Shot 2020-10-29 at 7 44 48 pm" src="https://user-images.githubusercontent.com/13775137/97545534-45a9db00-1a1f-11eb-8c0c-9c40dca03da5.png">
+
+Combining four of them gives you a **Puzzle Panel**
+
+<img width="243" alt="Screen Shot 2020-10-29 at 7 47 09 pm" src="https://user-images.githubusercontent.com/13775137/97545763-8d306700-1a1f-11eb-8aed-a3afe8cdd276.png">
+
+To edit your puzzle panel, you'll need a **Puzzle Composer**
+
+<img width="244" alt="Screen Shot 2020-10-29 at 7 49 16 pm" src="https://user-images.githubusercontent.com/13775137/97545932-d7194d00-1a1f-11eb-9351-9bdf92235847.png">
+
+To display them in a frame, you'll need an **Iron Puzzle Frame**
+
+<img width="243" alt="Screen Shot 2020-10-29 at 7 49 55 pm" src="https://user-images.githubusercontent.com/13775137/97546007-eef0d100-1a1f-11eb-9191-392765de5bd2.png">
+
+And if an **Iron Stand** for it if you feel fancy
+
+<img width="243" alt="Screen Shot 2020-10-29 at 7 51 49 pm" src="https://user-images.githubusercontent.com/13775137/97546180-2fe8e580-1a20-11eb-9897-a4bed520d011.png">
